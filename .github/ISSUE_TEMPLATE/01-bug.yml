@@ -15,7 +15,7 @@ body:
     value: |
       <!--- Provide a general summary of the issue in the title above -->
 
-      ## Steps to reproduce
+      ### Steps to reproduce
       <!--- 
         Provide short and simple instructions to reproduce your problem.
         Include code snippets or a link to a public repository, if relevant
@@ -24,16 +24,16 @@ body:
       2.
       3.
 
-      ## Expected behavior
+      ### Expected behavior
       <!--- Tell us what should happen -->
 
-      ## Current behavior
+      ### Current behavior
       <!--- Tell us what happens instead of the expected behavior -->
 
-      ## Environment
+      ### Environment
       <!--- Relevant information like your operating system, browser, package versions etc. -->
 
-      ## Detailed information
+      ### Detailed information
       <!--- Optional, if you have more detailed information, or if you know a possible solution. -->
   validations:
     required: true
