@@ -7,4 +7,4 @@ If you are interested in larger contributions or sponsoring, please get in conta
 
 ## Contributing to Open Pioneer Trails projects
 
-Please follow the [contribution guide](https://github.com/open-pioneer/trails-starter/blob/main/docs/Contributing.md) hosted within our documentation.
+Please follow the [contribution guide](https://open-pioneer.dev/trails-docs/Contributing/) hosted within our documentation.
